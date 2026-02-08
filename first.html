@@ -1,0 +1,136 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Kids Play School</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(#b3ffab, #12fff7);
+  overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+  background: #ff9800;
+  padding: 20px;
+  text-align: center;
+  animation: slideDown 2s;
+}
+
+header h1 {
+  color: white;
+  font-size: 40px;
+}
+
+header p {
+  color: white;
+  font-size: 18px;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 40px;
+}
+
+.hero img {
+  width: 200px;
+  animation: bounce 2s infinite;
+}
+
+/* CARDS */
+.section {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 30px;
+}
+
+.card {
+  width: 250px;
+  background: white;
+  border-radius: 15px;
+  text-align: center;
+  padding: 15px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.1);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+  background: #4caf50;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  animation: fadeIn 3s;
+}
+
+/* ANIMATIONS */
+@keyframes bounce {
+  0%,100% {transform: translateY(0);}
+  50% {transform: translateY(-20px);}
+}
+
+@keyframes slideDown {
+  from {transform: translateY(-100px);}
+  to {transform: translateY(0);}
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Happy Kids Play School</h1>
+  <p>Founder: Veera Sesha Sai Achanta</p>
+</header>
+
+<section class="hero">
+  <h2>Welcome to Our Play School 🎉</h2>
+  <img src="https://cdn-icons-png.flaticon.com/512/201/201818.png">
+  <p>Learning with fun, animals and nature 🌳🐶</p>
+</section>
+
+<section class="section">
+  <div class="card">
+    <img src="https://cdn.pixabay.com/photo/2017/08/30/01/05/kids-2691687_1280.jpg">
+    <h3>Happy Kids</h3>
+    <p>Kids learn and play together.</p>
+  </div>
+
+  <div class="card">
+    <img src="https://cdn.pixabay.com/photo/2016/03/27/21/16/animal-1284308_1280.jpg">
+    <h3>Animals</h3>
+    <p>Learn animals with pictures.</p>
+  </div>
+
+  <div class="card">
+    <img src="https://cdn.pixabay.com/photo/2016/11/29/04/17/forest-1868023_1280.jpg">
+    <h3>Forest & Nature</h3>
+    <p>Nature makes learning joyful.</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Happy Kids Play School | Founder: Veera Sesha Sai Achanta</p>
+</footer>
+
+</body>
+</html>
